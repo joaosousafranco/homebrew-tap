@@ -5,15 +5,15 @@
 # The URLs name the release's version, not the latest release, so each cask's checksums stay valid. The cask leaves
 # the macOS quarantine attribute alone: the first start goes through Privacy & Security › Open Anyway (see caveats).
 cask "cubo" do
-  version "0.1.172"
+  version "0.1.173"
 
   on_arm do
-    sha256 "22081d06fa82a1eb57b4bc6a5564ba1b157a61e626c4bb232bd8c6f6725a53b9"
+    sha256 "9488d72df360d11f01dd1d7e84ce3fbf593367daf44a03c6e860e88d19979670"
 
     url "https://github.com/joaosousafranco/cubo/releases/download/v#{version}/Cubo-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "75a8531705e47af3b4769e4df8b11f7e4fb798cd8c858eba3a899849cfeb91a4"
+    sha256 "f6624ff075ec5759dccb239e70e7343125f8c648856af4ca89e950db3e73aef7"
 
     url "https://github.com/joaosousafranco/cubo/releases/download/v#{version}/Cubo-mac-x64.dmg"
   end
